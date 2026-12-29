@@ -63,8 +63,39 @@ header span{font-size:15px}
 footer button{padding:6px}
 @media(max-width:355px){header span{font-size:0}header span:after{content:"🍳 好运社";font-size:14px}nav button{font-size:13px}}
 @media(max-height:480px){#stage{max-width:230px}}
+:root{--gold:linear-gradient(115deg,#8a511f,#ffdf96 17%,#bf843f 38%,#ffedae 64%,#cf964c 80%,#81511d);--wood:repeating-linear-gradient(3deg,#14050036 0,transparent 2px,#ffc6830c 4px,transparent 6px),linear-gradient(112deg,#27110a,#68351d 30%,#361a0e 65%,#1f0c07);--felt:radial-gradient(ellipse at 45% 30%,#256356,#103e35 58%,#071e1b);--cream:#fff0cd}
+body{background:radial-gradient(ellipse at top,#0000,#0d0705bc 90%) fixed,var(--wood) fixed;color:var(--cream);font-family:system-ui,'PingFang SC',sans-serif}
+body:before{content:'';position:fixed;inset:0;pointer-events:none;opacity:.26;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='630'%3E%3Cfilter id='a'%3E%3CfeTurbulence baseFrequency='.13 .005' numOctaves='4'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23a)'/%3E%3C/svg%3E");mix-blend-mode:overlay}
+header,main{position:relative;max-width:416px}header{padding:14px 2px}header span{color:#ffd994;letter-spacing:1px;font-family:serif}
+article,aside,dialog{background:var(--felt) padding-box,var(--gold) border-box;border:3px solid transparent;border-radius:26px;box-shadow:0 2px 0 #6f431f,0 5px 0 #301708,0 19px 25px #0009,inset 0 0 24px #0008,inset 0 0 0 2px #301e10;isolation:isolate}
+article:before,aside:before{content:'';position:absolute;inset:2px;z-index:-1;border:1px solid #ffe3a04d;border-radius:21px;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Cfilter id='b'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23b)'/%3E%3C/svg%3E");opacity:.22;mix-blend-mode:soft-light}
+aside{position:relative;padding:19px 14px}main{gap:26px}h1,h2{font-family:'Songti SC','Noto Serif CJK SC',serif;color:#ffe4a7;text-shadow:0 2px 1px #2e160c,0 4px 8px #0009;letter-spacing:2px}
+h1{margin:0 0 12px}h1:before{content:'—  ✦  DINING CLUB  ✦  —';display:block;font:10px Georgia;letter-spacing:3px;color:#e4bc75;margin:3px 0 5px}
+button,#back,nav button,input{background:linear-gradient(#2b554b,#102f29);color:#ffebc5;border:1px solid #c5a16488;border-radius:10px;box-shadow:inset 0 1px 1px #fff3,0 3px 0 #08130f,0 4px 6px #0006;text-shadow:0 1px 2px #000}
+header button{background:linear-gradient(#603622,#29130c)}
+.on,#go,#again,#back,form button,#count{color:#462608;background:linear-gradient(#fff0bd,#eac077 48%,#c18740 54%,#f3c67c);border:1px solid #ffdf9b;text-shadow:0 1px #fff6;box-shadow:inset 0 1px #fffa,0 3px #88501f,0 5px #42200d,0 7px 10px #0007}
+#go{letter-spacing:3px;border-radius:28px;width:85%;margin-top:6px;background:linear-gradient(#ffefb5,#f0c476 45%,#e9b56b 52%,#d7a251);font-size:20px}
+button:active,#go:active{transform:translateY(3px);filter:brightness(.95)}
+#hint{color:#e2d6b7;margin-top:15px}#readout{margin:16px auto 0!important;width:94%;padding:7px;background:#061f1bea;box-shadow:inset 0 3px 7px #000b,0 1px #ffd99066;border-radius:9px;color:#ffdf96}
+#stage{perspective:780px;max-width:min(330px,36svh);margin:8px auto 12px;touch-action:manipulation}
+#stage svg{filter:drop-shadow(3px 12px 6px #0009);transform:rotateX(5deg)}
+#stage.wheel svg{transform:rotateX(17deg);filter:drop-shadow(0 3px #915a29) drop-shadow(0 5px #4c260e) drop-shadow(1px 11px 8px #000a)}
+#disc>g{stroke:#764515}#disc text{font-family:system-ui;font-weight:800}
+#list label{border-color:#ffdb9a35}label input{accent-color:#dda857;box-shadow:none}form input{background:#fff1d5;color:#291a09;text-shadow:none}
+.cards{transform-style:preserve-3d;transform:rotateX(9deg)}
+.cards button,.cards button:nth-child(even){background:repeating-linear-gradient(45deg,#fff1 0 1px,transparent 1px 6px),repeating-linear-gradient(-45deg,#ffd99615 0 1px,transparent 1px 6px),linear-gradient(135deg,#b63d30,#53111a);border:3px solid #f5ddac;border-radius:9px;color:#ffdfa1;box-shadow:inset 0 0 0 4px #59131b,inset 0 0 0 5px #e4b973,0 2px #917043,0 7px 8px #0009;text-shadow:0 3px 3px #0009}
+.cards button.win:nth-child(n){background:linear-gradient(140deg,#fff8df,#e3bb79);color:#41200e;text-shadow:none;padding:4px;transform:translateZ(14px)}
+.ticket,.machine{color:#4e2410;background:linear-gradient(120deg,#fff1c4,#deb26d);border:2px solid #966328;box-shadow:inset 0 0 0 4px #ffebae,inset 0 0 0 5px #9e6b33,0 4px #966535,0 16px 18px #0009}
+.machine{background:linear-gradient(120deg,#601919,#b94233 29%,#751b16 74%,#440f0c);color:#ffda8a;transform:rotateX(10deg);box-shadow:inset 0 0 0 3px #eab56a,0 8px #461108,0 18px 16px #000a}
+.machine div,.ticket div{color:#312110;border:3px solid #be8840;background:linear-gradient(#be9c6c,#ffefd2 24%,#fffbe8 56%,#f5dbb2 80%,#986e45);box-shadow:inset 0 5px 12px #0008}
+.machine small{text-shadow:0 0 12px orange;color:#fff9b9}
+#pop{color:var(--cream);box-shadow:0 20px 60px #000b,inset 0 0 16px #0008}
+#icon{filter:drop-shadow(0 7px 5px #0007)}dialog::backdrop{background:#050e0cac;backdrop-filter:blur(4px)}
+#notice{color:#261509}
+@media(max-height:680px){h1:before{display:none}header{padding:6px 0}#stage{max-width:32svh}#readout{padding:3px}#go{margin:0}article{padding-top:7px}nav button{min-height:36px}}
+@media(min-width:900px) and (pointer:fine){main,header{max-width:970px}main{grid-template-columns:1.25fr 1fr}article{padding:22px}#stage{max-width:min(385px,44vh)}#menuJump,#back{display:none}#list{height:46vh}}
 </style>
-<div id=notice>当前窗口未启动互动功能。若一直显示此提示，请用浏览器打开网页版，文件预览可能无法抽签。</div><div id=shade hidden></div><header><span>🍳 饭点好运社</span><button id=menuJump>选菜单 ↓</button><button id=historyBtn>抽签记录</button></header>
+<div id=notice>当前窗口未启动互动功能。若一直显示此提示，请用浏览器打开网页版，文件预览可能无法抽签。</div><div id=shade hidden></div><header><span>✦ 饭点好运社</span><button id=menuJump>选菜单 ↓</button><button id=historyBtn>抽签记录</button></header>
 <main><article><h1>今天吃什么？</h1><nav><button>大转盘</button><button>竹筒抽签</button><button>彩球摇奖</button><button>幸运翻牌</button><button>刮刮乐</button><button>点餐机</button></nav><div id=readout style="font-size:17px;font-weight:800;margin-top:12px;overflow-wrap:anywhere"></div><div id=stage></div><button id=go></button><p id=hint></p></article>
 <aside><section><h2>我的菜单</h2><b id=count></b></section><div id=cats></div><form><input required maxlength=25 placeholder="加一道想吃的…" aria-label="菜名"><button>＋ 添加</button></form><div id=list></div><footer><button id=all>全选本类</button><button id=none>清空勾选</button><button id=swap>重新发牌</button></footer><button id=back>↑ 返回抽签</button></aside></main>
 <dialog id=pop><div id=icon style="font-size:60px"></div><small id=caption></small><h2 id=result></h2><div id=records></div><button id=closeBtn>就吃这个！</button> <button id=again>再抽一次</button></dialog>
@@ -990,7 +1021,7 @@ const $=s=>document.querySelector(s), stage=$('#stage'),go=$('#go'),pop=$('dialo
 let data={extra:[],off:[],log:[]};try{Object.assign(data,JSON.parse(localStorage.meal100||'{}'))}catch{}
 function save(){try{localStorage.meal100=JSON.stringify(data)}catch{}}
 let cat='全部',mode=0,busy=false,pool=[],batch=[],foods=[]
-const pick=n=>Math.floor(Math.random()*n),colors=['#ffe477','#ff947f','#9edbc5','#fff6dd'],esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
+const pick=n=>Math.floor(Math.random()*n),colors=['#fae5b5','#a72e1e','#edbb6c','#16493e'],esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
 function render(){
 foods=Object.entries(groups).flatMap(([g,[e,s]])=>s.split(' ').map(n=>({n,e,g}))).concat(data.extra.map(n=>({n,e:'🍽️',g:'自选'})))
 let shown=foods.filter(f=>cat=='全部'||f.g==cat)
@@ -1004,7 +1035,21 @@ function change(arr,on){let set=new Set(data.off);arr.forEach(f=>on?set.delete(f
 $('form').onsubmit=e=>{e.preventDefault();let input=$('form input'),n=input.value.trim();if(!n)return;let old=foods.find(f=>f.n==n);if(!old)data.extra.unshift(n);cat=old?old.g:'自选';input.value='';$('#list').scrollTop=0;change([{n}],true)}
 const svg=s=>'<svg viewBox="0 0 400 400" stroke="#392322" stroke-width="4" fill="#392322">'+s+'</svg>',txt=(x,y,t,size=18)=>'<text stroke="none" text-anchor="middle" font-weight="900" x="'+x+'" y="'+y+'" font-size="'+size+'">'+t+'</text>'
 function readDish(i){let f=batch[i];if(f)$('#readout').textContent=f.e+' '+f.n+' · '+(i+1)+'/'+batch.length}
+function finish(s){
+const gradient=(id,stops,rad=false)=>{let tag=rad?'radialGradient':'linearGradient';return '<'+tag+' id="'+id+'" '+(rad?'cx="31%" cy="24%" r="80%"':'')+'>'+stops.split(' ').map((c,i,a)=>'<stop offset="'+i/(a.length-1)+'" stop-color="#'+c.slice(0,6)+'" stop-opacity="'+(c.length>6?Number(c.slice(6)):1)+'"/>').join('')+'</'+tag+'>'}
+let defs=gradient('brass','572c0c f7c976 fff2c5 c38942 855122 f7ce82 fff2b8 894b1a')+gradient('lacquer','330902 96291c d15436 8c2017 70160f 942c1b 350b05')+gradient('bamboo','92562a f4bf69 ffe7ab e2a65c 8b4c16')+gradient('glass','ffffff.66 ffffff.08 ffffff.01 061e23.28',true)+gradient('hub','ffeab5 e9b761 a46824 432007',true)+gradient('b0','ffffff ff9482 d82b19 5e0805',true)+gradient('b1','ffffff 8ecdf4 136197 061432',true)+gradient('b2','ffffff ffe998 e6a020 793507',true)
+if(mode===0){
+s=s.replace('#f65c43','url(#brass)').replaceAll('fill="#fff7cc"','fill="url(#hub)"').replace('<circle cx="200" cy="200" r="42" fill="#fff9e6"/>','<circle cx="200" cy="200" r="173" stroke="#663912" stroke-width="2" fill="url(#glass)"/><circle cx="200" cy="204" r="50" fill="#411a0c"/><circle cx="200" cy="200" r="50" stroke="url(#brass)" stroke-width="5" fill="url(#hub)"/><circle cx="200" cy="200" r="39" fill="url(#lacquer)" stroke="#ffdf8d" stroke-width="2"/>').replace('y="211"','y="211" fill="#fff3c6"').replace('fill="#ffdf54" d="M181 5H219L200 45Z"','fill="url(#lacquer)" stroke="#ffde8c" stroke-width="3" d="M181 2H219L200 45Z"')
+}else if(mode===1){
+s=s.replace('#db9791','#031712').replaceAll('#ffcd72','url(#bamboo)').replace('#ed5034','url(#lacquer)').replace('#ffe477','url(#hub)').replace('stroke="url(#bamboo)"','stroke="url(#brass)"')
+}else{
+s=s.replace('#ee523d','url(#lacquer)').replace('#fff9e5','url(#brass)').replace('#bce7e3','#0a3435').replaceAll('#ff7867','url(#b0)').replaceAll('#76afff','url(#b1)').replaceAll('#ffdb57','url(#b2)').replaceAll('r="16" fill="white"','r="14" fill="#fff4db"')
+s+='<circle cx="200" cy="172" r="140" fill="url(#glass)" stroke="url(#brass)"/><path d="M95 115Q130 48 204 49" stroke="white" stroke-opacity=".49" fill="none" stroke-width="9" stroke-linecap="round"/>'
+}
+return '<defs>'+defs+'</defs>'+s
+}
 function draw(){
+stage.classList.toggle('wheel',mode===0)
 tabs.forEach((b,i)=>b.className=i==mode?'on':'')
 let a=pool.slice();batch=[];while(a.length&&(!mode||batch.length<6))batch.push(a.splice(pick(a.length),1)[0])
 go.disabled=!pool.length;$('#swap').hidden=mode!==3||pool.length<=6;$('#readout').hidden=!!mode||!pool.length
@@ -1017,7 +1062,7 @@ if(!mode){
 readDish(0)
 let d=360/batch.length,r=d*Math.PI/360,x=173*Math.sin(r),y=200-173*Math.cos(r)
 s='<circle cx="200" cy="205" r="190"/><circle cx="200" cy="200" r="190" fill="#f65c43"/><g id="disc">'
-batch.forEach((f,i)=>{s+='<g transform="rotate('+i*d+' 200 200)">'+(batch.length==1?'<circle cx="200" cy="200" r="173" fill="#ffe477"/>':'<path stroke-width="'+(batch.length>32?.55:2)+'" fill="'+colors[i%4]+'" d="M200 200 L'+(200-x)+' '+y+' A173 173 0 0 1 '+(200+x)+' '+y+'Z"/>')+(batch.length>8?'<text x="200" y="39" transform="rotate(90 200 39)" dominant-baseline="central" stroke="none" font-weight="bold" font-size="'+Math.min(16,630/batch.length)+'">'+esc(f.n.length>6?f.n.slice(0,5)+'…':f.n)+'</text>':txt(200,75,f.e,30)+txt(200,101,esc(f.n.length>6?f.n.slice(0,5)+'…':f.n),f.n.length>5?12:f.n.length>4?14:17))+'</g>'})
+batch.forEach((f,i)=>{s+='<g transform="rotate('+i*d+' 200 200)" fill="'+(i%2?'#fff7de':'#311709')+'">'+(batch.length==1?'<circle cx="200" cy="200" r="173" fill="#ffe477"/>':'<path stroke-width="'+(batch.length>32?.55:2)+'" fill="'+colors[i%4]+'" d="M200 200 L'+(200-x)+' '+y+' A173 173 0 0 1 '+(200+x)+' '+y+'Z"/>')+(batch.length>8?'<text x="200" y="39" transform="rotate(90 200 39)" dominant-baseline="central" stroke="none" font-weight="bold" font-size="'+Math.min(16,630/batch.length)+'">'+esc(f.n.length>6?f.n.slice(0,5)+'…':f.n)+'</text>':txt(200,75,f.e,30)+txt(200,101,esc(f.n.length>6?f.n.slice(0,5)+'…':f.n),f.n.length>5?12:f.n.length>4?14:17))+'</g>'})
 s+='</g>'+Array.from({length:32},(_,i)=>'<circle transform="rotate('+i*11.25+' 200 200)" cx="200" cy="18" r="4" fill="#fff7cc" stroke="none"/>').join('')+'<circle cx="200" cy="200" r="42" fill="#fff9e6"/>'+txt(200,211,'GO',29)+'<path fill="#ffdf54" d="M181 5H219L200 45Z"/>'
 }else if(mode==1){
 s='<ellipse cx="200" cy="365" rx="119" ry="14" fill="#db9791" stroke="none"/><ellipse cx="200" cy="181" rx="100" ry="32"/>'
@@ -1027,7 +1072,7 @@ s+='<path fill="#ed5034" d="M99 180Q200 227 301 180L278 342Q200 379 122 342Z"/><
 s='<path fill="#ee523d" d="M115 271H285L328 370H72Z"/><circle cx="200" cy="172" r="152" fill="#fff9e5"/><circle cx="200" cy="172" r="140" fill="#bce7e3"/>'
 for(let i=0;i<19;i++){let r=i<12?108:i<18?55:0,t=i*Math.PI/(i<12?6:3);s+='<g class="ball" transform="translate('+(200+r*Math.cos(t))+' '+(172+r*Math.sin(t))+')"><circle r="25" stroke-width="2" fill="'+['#ff7867','#76afff','#ffdb57'][i%3]+'"/><circle r="16" fill="white" stroke="none"/>'+txt(0,6,i+1,15)+'</g>'}
 s+='<rect x="139" y="330" width="122" height="25" rx="12"/>'
-}stage.innerHTML=svg(s)}
+}stage.innerHTML=svg(finish(s))}
 tabs.forEach((b,i)=>b.onclick=()=>{mode=i;draw()});$('#swap').onclick=draw
 let prize
 function special(){
@@ -1040,7 +1085,7 @@ stage.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>run(i))
 prize=pool[pick(pool.length)]
 stage.innerHTML='<div class="ticket">✦ 好运餐券 ✦<div>'+prize.e+' '+esc(prize.n)+'<canvas width="600" height="280"></canvas></div><small>今日限定 · 每刮必中</small></div>'
 let c=stage.querySelector('canvas'),g=c.getContext('2d'),points=new Set()
-g.fillStyle='#a5acb6';g.fillRect(0,0,600,280);g.fillStyle='#cdd1d6'
+let silver=g.createLinearGradient(0,0,550,280);['#747779','#ebebe6','#a9a99f','#efeee7','#92928e'].forEach((v,i)=>silver.addColorStop(i/4,v));g.fillStyle=silver;g.fillRect(0,0,600,280);g.fillStyle='#cdd1d6'
 for(let x=0;x<600;x+=22)for(let y=0;y<280;y+=22)g.fillRect(x,y,4,4)
 g.fillStyle='#392322';g.font='bold 38px sans-serif';g.textAlign='center';g.fillText('刮 开 看 看',300,150);g.globalCompositeOperation='destination-out'
 function scratch(e){if(busy||!dragging)return
@@ -1090,3 +1135,4 @@ $('#menuJump').onclick=()=>$('aside').scrollIntoView({block:'start'})
 $('#back').onclick=()=>window.scrollTo(0,0)
 render();$('#notice').hidden=true
 </script></html>
+
